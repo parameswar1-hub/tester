@@ -26,10 +26,6 @@ Video streaming was stopped; AI-generated summary can be written in the video co
 
 Participants were encouraged to share notes in the WhatsApp group for mutual benefit
 
-The instructor's team also helps with notes and summaries
-
-------------------------+
-
 
 
 
